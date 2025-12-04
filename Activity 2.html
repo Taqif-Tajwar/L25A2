@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 2(Conditional statement)</title>
+</head>
+<body>
+    <p>Click on the button for time-based greeting</p>
+    <button onclick="mf()">Try it</button>
+    <p id="hour"></p>
+    <p id="greeting"></p>
+    <script>
+        function mf(){
+            var greeting
+            var time=new Date().getHours()
+
+            if(time <10){
+                greeting = "Good Morning"
+            }
+            else if(time<20){
+                greeting = "Good day"
+            }
+            else{
+                greeting = "Good Evening"
+            }
+            document.getElementById("hour").innerHTML = "Current hour is: "+time
+            document.getElementById("greeting").innerHTML=greeting
+        }
+    </script>
+</body>
+</html>
